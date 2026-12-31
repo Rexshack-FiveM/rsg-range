@@ -42,3 +42,6 @@ Channel `range`: `set rsg_webhook_range "https://discord.com/api/webhooks/..."` 
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
+
+## License
+Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3).
